@@ -49,3 +49,29 @@ cp .env.example .env.local
 # 3. Iniciar o servidor de desenvolvimento
 npm run dev
 ```
+
+## Demo ao vivo
+
+https://licit-dar.vercel.app
+
+## Variáveis de ambiente
+
+Copie `.env.example` para `.env.local` e preencha os valores localmente. Os nomes das variáveis são:
+
+- `NEXT_PUBLIC_SUPABASE_URL`
+- `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+- `SUPABASE_SERVICE_ROLE_KEY`
+- `UPSTASH_REDIS_REST_URL`
+- `UPSTASH_REDIS_REST_TOKEN`
+- `PNCP_API_BASE_URL`
+- `ASAAS_API_KEY`
+- `ASAAS_WEBHOOK_SECRET`
+- `NEXT_PUBLIC_APP_URL`
+
+## English summary
+
+Licit-Dar is a radar and filtering tool for Brazilian public procurement opportunities. It queries Brazil's official PNCP public API in real time and lets users filter public tenders by keyword, state (UF), modality and estimated value range, with a Kanban-style pipeline to track opportunities through each stage. The stack is Next.js 14 (App Router), React 18, TypeScript and Tailwind CSS on the front end, Next.js Route Handlers on the back end, Supabase (PostgreSQL with Row Level Security) for data and authentication, and Upstash Redis for caching and rate limiting. Live demo: https://licit-dar.vercel.app
+
+## Licença
+
+MIT — veja o arquivo [LICENSE](LICENSE). Copyright (c) 2026 Gabriel Utsch Souza.
